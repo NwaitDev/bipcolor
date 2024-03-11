@@ -1,0 +1,102 @@
+{
+	"name": "BIP",
+	"scopeName": "source.bip",
+	"fileTypes": [".bip"],
+	"patterns": [
+		{
+			"include": "#keywords"
+		},
+		{
+			"include": "#strings"
+		},
+		{
+			"include": "#regions"
+		},
+		{
+			"include": "#types"
+		},
+		{
+			"include": "#variables"
+		},
+		{
+			"include": "#constants"
+		}
+	],
+	"repository": {
+		"keywords": {
+			"patterns": [
+				{
+					"name": "keyword.operator",
+					"match": "\\b(export|define|on|down|from|to)\\b"
+				},
+				{
+					"name": "keyword.operator",
+					"match": "\\b(extern|function|operator|export|define|on|down|from|to)\\b"
+				}
+			]
+		},
+		"strings": {
+			"name": "string.quoted.double",
+			"begin": "\"",
+			"end": "\"",
+			"patterns": [
+				{
+					"name": "constant.character.escape",
+					"match": "\\\\."
+				}
+			]
+		},
+		"regions": {
+			"patterns": [
+				{
+					"name": "meta.function",
+					"begin": "\\b(package|atom type|compound type|connector type)\\b",
+					"end": "\\bend\\b",
+					"patterns": [
+						{
+							"include": "$self"
+						}
+					]
+				},
+				{
+					"name": "meta.code",
+					"begin":"\\{",
+					"end":"\\}",
+					"patterns":[
+						{
+							"include":"source.cpp"
+						}
+					]
+				}
+			]
+		},
+		"types": {
+			"patterns": [
+				{
+					"name": "storage.type",
+					"match": "\\b(int|bool|float|string)\\b"
+				},
+				{
+					"name": "storage.type.bip",
+					"match": "\\b(package|port|data|place|atom|connector|compound|function|operator)\\b"
+				},
+				{
+					"name":"storage.type.modifier",
+					"match":"\\b(extern|const)\\b"
+				}
+			]
+		},
+		"variables":{
+			"patterns" :[{
+				"name":"variable.language",
+				"match":"\\binitial\\b"
+			}]
+		},
+		"constants":{
+			"patterns" :[{
+				"name":"constant.language",
+				"match": "\\b(true|false)\\b"
+			}]
+		}
+	}
+}

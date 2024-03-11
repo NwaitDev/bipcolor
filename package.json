@@ -1,0 +1,25 @@
+{
+  "name": "bip",
+  "displayName": "BIPcoloration",
+  "description": "Code coloration for BIP language (Behavior Interaction Priority)",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.87.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "bip",
+      "aliases": ["BIP", "bip"],
+      "extensions": [".bip"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "bip",
+      "scopeName": "source.bip",
+      "path": "./syntaxes/bip.tmLanguage.json"
+    }]
+  }
+}
