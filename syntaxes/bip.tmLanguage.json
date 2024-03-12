@@ -20,18 +20,17 @@
 		},
 		{
 			"include": "#constants"
+		},
+		{
+			"include": "#comments"
 		}
 	],
 	"repository": {
 		"keywords": {
 			"patterns": [
 				{
-					"name": "keyword.operator",
-					"match": "\\b(export|define|on|down|from|to)\\b"
-				},
-				{
-					"name": "keyword.operator",
-					"match": "\\b(extern|function|operator|export|define|on|down|from|to)\\b"
+					"name":"keyword.control.bip",
+					"match":"\\b(export|define|on|down|from|to|if|then|else|fi|do|provided|end)\\b"
 				}
 			]
 		},
@@ -48,16 +47,7 @@
 		},
 		"regions": {
 			"patterns": [
-				{
-					"name": "meta.function",
-					"begin": "\\b(package|atom type|compound type|connector type)\\b",
-					"end": "\\bend\\b",
-					"patterns": [
-						{
-							"include": "$self"
-						}
-					]
-				},
+				
 				{
 					"name": "meta.code",
 					"begin":"\\{",
@@ -78,11 +68,11 @@
 				},
 				{
 					"name": "storage.type.bip",
-					"match": "\\b(package|port|data|place|atom|connector|compound|function|operator)\\b"
+					"match": "\\b(package|port|data|place|atom|connector|compound|component|function|operator)\\b"
 				},
 				{
 					"name":"storage.type.modifier",
-					"match":"\\b(extern|const)\\b"
+					"match":"\\b(extern|const|type)\\b"
 				}
 			]
 		},
@@ -97,6 +87,35 @@
 				"name":"constant.language",
 				"match": "\\b(true|false)\\b"
 			}]
+		},
+		"comments":{
+			"patterns":[
+				{
+					"begin": "(\\/\\*)",
+					"beginCaptures": {
+						"0": { "name": "punctuation.definition.comment.begin" }
+					},
+					"end": "(\\*\\/)",
+					"endCaptures": {
+						"0": { "name": "punctuation.definition.comment.end" }
+					},
+					"name": "comment.block",
+					"patterns": [
+						{
+							"match": "(TODO:|FIXME:)",
+							"name": "comment.block.todo"
+						}
+					]
+				},
+				{
+					"match": "(\\/\\/).*$",
+					"captures": {
+						"1": { "name": "punctuation.definition.comment" }
+					},
+					"name": "comment.line"
+				}
+			]
 		}
 	}
+	
 }
