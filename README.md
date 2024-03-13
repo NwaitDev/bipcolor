@@ -8,7 +8,7 @@ Doesn't do much yet. Need to implement code completion, code snippets and syntax
 
 ## Requirements
 
-Requires vscode engine version 1.87.0 or higher to make sure everithing works well.
+Requires vscode engine version 1.80.0 or higher to make sure everithing works well.
 
 ## Known Issues
 

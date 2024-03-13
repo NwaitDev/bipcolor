@@ -7,8 +7,13 @@
     "name": "Nathan Gallone",
     "email": "nathangallone@hotmail.com"
   },
+  "publisher": "NwaitDev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NwaitDev/bip.git"
+  },
   "engines": {
-    "vscode": "^1.87.0"
+    "vscode": "^1.80.0"
   },
   "categories": [
     "Programming Languages"

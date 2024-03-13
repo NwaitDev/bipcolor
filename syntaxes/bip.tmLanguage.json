@@ -30,7 +30,7 @@
 			"patterns": [
 				{
 					"name":"keyword.control.bip",
-					"match":"\\b(export|define|on|down|from|to|if|then|else|fi|do|provided|end)\\b"
+					"match":"\\b(export|define|on|down|up|from|to|if|then|else|fi|do|provided|end)\\b"
 				}
 			]
 		},
