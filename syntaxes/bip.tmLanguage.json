@@ -30,7 +30,7 @@
 			"patterns": [
 				{
 					"name":"keyword.control.bip",
-					"match":"\\b(export|define|on|down|up|from|to|if|then|else|fi|do|provided|end)\\b"
+					"match":"\\b(export|define|on|down|up|from|to|if|then|else|fi|do|provided|end|use|data)\\b"
 				}
 			]
 		},
@@ -68,7 +68,7 @@
 				},
 				{
 					"name": "storage.type.bip",
-					"match": "\\b(package|port|data|place|atom|connector|compound|component|function|operator)\\b"
+					"match": "\\b(package|port|place|atom|connector|compound|component|function|operator|priority)\\b"
 				},
 				{
 					"name":"storage.type.modifier",
