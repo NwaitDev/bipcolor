@@ -1,56 +1,61 @@
 {
-  "name": "bipcolor",
-  "displayName": "BIPcoloration",
-  "description": "Code coloration for BIP language (Behavior Interaction Priority)",
-  "version": "0.0.3",
-  "author": {
-    "name": "Nathan Gallone",
-    "email": "nathangallone@hotmail.com"
-  },
-  "publisher": "NwaitDev",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/NwaitDev/bip.git"
-  },
-  "engines": {
-    "vscode": "^1.80.0"
-  },
-  "categories": [
-    "Programming Languages"
-  ],
-  "contributes": {
-    "languages": [
-      {
-        "id": "bip",
-        "aliases": [
-          "BIP",
-          "bip"
-        ],
-        "extensions": [
-          ".bip"
-        ],
-        "configuration": "./language-configuration.json"
-      }
-    ],
-    "grammars": [
-      {
-        "language": "bip",
-        "scopeName": "source.bip",
-        "path": "./syntaxes/bip.tmLanguage.json"
-      }
-    ],
-    "activationEvents": [
-      "onLanguage:bip"
-    ]
-  },
-  "scripts": {
-    "vscode:prepublish": "npm run esbuild-base -- --minify",
-    "esbuild-base": "esbuild ./src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node",
-    "esbuild": "npm run esbuild-base -- --sourcemap",
-    "esbuild-watch": "npm run esbuild-base -- --sourcemap --watch",
-    "test-compile": "tsc -p ./"
-  },
-  "devDependencies": {
-    "esbuild": "^0.20.1"
-  }
+	"name": "bipcolor",
+	"displayName": "BIPcoloration",
+	"description": "Code coloration for BIP language (Behavior Interaction Priority)",
+	"version": "0.0.3",
+	"author": {
+		"name": "Nathan Gallone",
+		"email": "nathangallone@hotmail.com"
+	},
+	"publisher": "NwaitDev",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/NwaitDev/bip.git"
+	},
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": [
+		"Programming Languages"
+	],
+	"contributes": {
+		"languages": [
+			{
+				"id": "bip",
+				"aliases": [
+					"BIP",
+					"bip"
+				],
+				"extensions": [
+					".bip"
+				],
+				"configuration": "./language-configuration.json"
+			}
+		],
+		"grammars": [
+			{
+				"language": "bip",
+				"scopeName": "source.bip",
+				"path": "./syntaxes/bip.tmLanguage.json"
+			}
+		],
+		"activationEvents": [
+			"onLanguage:bip"
+		]
+	},
+	"scripts": {
+		"vscode:prepublish": "npm run esbuild-base -- --minify",
+		"esbuild-base": "esbuild ./src/extension.ts --bundle --outfile=dist/extension.js --external:vscode --format=cjs --platform=node",
+		"esbuild": "npm run esbuild-base -- --sourcemap",
+		"esbuild-watch": "npm run esbuild-base -- --sourcemap --watch",
+		"test-compile": "tsc -p ./"
+	},
+	"devDependencies": {
+		"esbuild": "^0.20.1"
+	},
+	"__metadata": {
+		"isApplicationScoped": false,
+		"installedTimestamp": 1710947295024,
+		"pinned": true
+	}
 }

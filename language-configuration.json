@@ -28,7 +28,7 @@
         ["'", "'"]
     ],
     "indentationRules": {
-        "increaseIndentPattern": "^((?!\\/\\/).)*(\\{[^}\"'`]*|\\([^)\"'`]*|\\[[^\\]\"'`]*|package\\s\\w+|on((\\s+\\w+)\\s+(from|to|do))+\\s*|(atom|connector|compound)\\s+type\\s+\\w+\\s*\\(.*\\))$",
+        "increaseIndentPattern": "^((?!\\/\\/).)*(\\{[^}\"'`]*|\\([^)\"'`]*|\\[[^\\]\"'`]*|package\\s\\w+|on((\\s+\\w+)\\s+(from|to|provided|do))+\\s*|(atom|connector|compound)\\s+type\\s+\\w+\\s*\\(.*\\))$",
         "decreaseIndentPattern": "^((?!.*?\\/\\*).*\\*/)?\\s*([\\)\\}\\]]|end).*$"
     }
 }
