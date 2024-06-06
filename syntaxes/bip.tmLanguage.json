@@ -58,6 +58,10 @@
 					"patterns":[
 						{
 							"include":"source.cpp"
+						},
+						{
+							"name":"keyword.control.bip",
+							"match":"\\b(export|define|on|down|up|from|to|if|then|else|fi|do|provided|end|use|data|as)\\b"
 						}
 					]
 				}

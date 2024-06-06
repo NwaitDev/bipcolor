@@ -2,7 +2,7 @@
 	"name": "bipcolor",
 	"displayName": "BIPcoloration",
 	"description": "Code coloration for BIP language (Behavior Interaction Priority)",
-	"version": "0.0.3",
+	"version": "0.0.4",
 	"author": {
 		"name": "Nathan Gallone",
 		"email": "nathangallone@hotmail.com"
@@ -57,5 +57,8 @@
 		"isApplicationScoped": false,
 		"installedTimestamp": 1710947295024,
 		"pinned": true
+	},
+	"dependencies": {
+		"uri-js": "^4.2.2"
 	}
 }
