@@ -18,6 +18,11 @@
             "open":"(package\\s\\w+|(atom|connector|compound)\\s+type\\s+\\w+\\s*\\(.*\\))",
             "close":"end", 
             "notIn": ["string", "comment"]
+        },
+        {
+            "open":"if",
+            "close":"then", 
+            "notIn": ["string", "comment"]
         }
     ],
     "surroundingPairs": [
@@ -28,7 +33,7 @@
         ["'", "'"]
     ],
     "indentationRules": {
-        "increaseIndentPattern": "^((?!\\/\\/).)*(\\{[^}\"'`]*|\\([^)\"'`]*|\\[[^\\]\"'`]*|package\\s\\w+|on((\\s+\\w+)\\s+(from|to|provided|do))+\\s*|(atom|connector|compound)\\s+type\\s+\\w+\\s*\\(.*\\))$",
-        "decreaseIndentPattern": "^((?!.*?\\/\\*).*\\*/)?\\s*([\\)\\}\\]]|end).*$"
+        "increaseIndentPattern": "^((?!\\/\\/).)*(\\{[^}\"'`]*|\\([^)\"'`]*|\\[[^\\]\"'`]*|package\\s\\w+|then|else|on((\\s+\\w+)\\s+(from|to|provided|do))+\\s*|(atom|connector|compound)\\s+type\\s+\\w+\\s*\\(.*\\))$",
+        "decreaseIndentPattern": "^((?!.*?\\/\\*).*\\*/)?\\s*([\\)\\}\\]]|end|fi|else).*$"
     }
 }
