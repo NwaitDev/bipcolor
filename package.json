@@ -59,6 +59,7 @@
 		"pinned": true
 	},
 	"dependencies": {
-		"uri-js": "^4.2.2"
+		"uri-js": "^4.2.2",
+		"vsce": "^1.97.0"
 	}
 }
